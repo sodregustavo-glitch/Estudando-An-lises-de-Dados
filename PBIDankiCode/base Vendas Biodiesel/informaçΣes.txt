@@ -1,0 +1,6 @@
+Dados - vendas de biodiesel por UF 2016 a 2019
+URL: http://www.anp.gov.br/arquivos/dadosabertos/vendas-biodiesel-uf-2016-2018.csv
+
+Do resumo do conjunto de dados
+Dados mensais de venda de biodiesel por produtores, apresentados anualmente
+Fonte: A - Vendas de derivados de petróleo e biocombustíveis - Biodiesel
