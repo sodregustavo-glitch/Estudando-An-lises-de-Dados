@@ -1,0 +1,31 @@
+"Olá! Vou apresentar uma análise completa que fiz sobre os dados abertos do Programa Bolsa Formação, entre 2011 e 2023. O objetivo foi entender não só quantos alunos concluíram o programa, mas onde e como ele perdeu estudantes, e quanto custou cada conclusão.
+
+Todo o tratamento dos dados — correção de acentuação, padronização das redes e testes estatísticos — foi feito em Python, e trouxe os resultados consolidados para este dashboard no Power BI. A apresentação segue um funil: começamos pelo Brasil inteiro, descemos até a Bahia e o nível de curso, testamos se o padrão é nacional e fechamos olhando tempo e orçamento."
+
+"Aqui temos a fotografia nacional: são 4,85 milhões de matrículas totais, 3,12 milhões de concluídas e uma taxa geral de conclusão de 64,3%.
+
+O gráfico da esquerda mostra a primeira descoberta metodológica do projeto: a diferença entre medir conclusão apenas sobre desfechos (quem concluiu ou reprovou) versus sobre todas as matrículas. Veja que o Maranhão lidera com 97,5% sobre desfechos, enquanto a Bahia fecha a tabela com 77,3% — e cai para 58,0% sobre todas as matrículas. Já estados como São Paulo e Distrito Federal caem na barra azul não por reprovação, mas porque concentram muitas matrículas ainda em curso. No gráfico da direita, vemos a escala de oferta por rede, com forte peso do Sistema S na maior parte do país."
+
+"Como a Bahia apareceu como o pior desempenho do país, abri o estado por rede. Aqui descobrimos que o problema não é homogêneo: a rede pública conclui 65,7%, o Sistema S conclui 56,4% mas reprova 25,7% — quase o triplo da média nacional da própria rede —, e a privada reprova apenas 0,2%, mas tem 22,8% de abandono.
+
+Descendo ao nível de curso no Sistema S baiano, o gráfico de dispersão embaixo revela o coração da análise: abandono e reprovação quase não coexistem no mesmo curso. Cursos técnicos longos — especialmente de tecnologia, como Técnico em Informática e Telecomunicações — têm altíssimo abandono e reprovação quase zero; já cursos FIC presenciais curtos concentram a reprovação com abandono residual."
+
+"A pergunta natural era: essa troca entre abandono e reprovação é uma particularidade da Bahia ou um padrão do programa inteiro? Para testar, calculei a correlação de Pearson entre abandono e reprovação para todas as combinações de UF e rede no Brasil.
+
+Como o gráfico mostra, a grande maioria das barras aponta para a esquerda — correlação negativa. Na tabela resumo à esquerda, vemos o gradiente nacional: −0,37 no Sistema S, −0,23 na rede pública e −0,05 na privada (onde quase não há reprovação). Isso comprova que o padrão é estrutural: onde o aluno evade cedo, ele não chega à avaliação final; onde o curso é curto, o insucesso aparece como reprovação."
+
+"Na dimensão temporal, agrupei os anos em fases do programa para evitar distorções de cursos ofertados em poucos anos. O abandono nos cursos técnicos não é estático: ele foi de 61,9% na expansão (2011–2014), piorou para 67,0% na retração (2015–2016) e recuou para 45,7% na fase mínima (2017–2019). Já a reprovação extrema dos cursos FIC ficou concentrada quase toda na expansão; fora dela, os volumes são pequenos demais para comparação direta, como destaquei na nota ao lado."
+
+"Para fechar, cruzei as matrículas concluídas com os recursos empenhados, em valores nominais. O gráfico de linha mostra três eras claras: no auge da expansão (2012–2014), o custo por concluinte era competitivo e estável, entre R$ 2,8 mil e R$ 3,2 mil. Na retração (2015–2016), o número salta para R$ 18,3 mil e R$ 29,7 mil — não porque o curso ficou dez vezes mais caro, mas pelo descasamento entre restos a pagar e a queda abrupta de matrículas.
+
+Olhando por rede no período mais comparável, que é a expansão (2011–2014), a rede pública teve o menor custo por concluinte (R$ 2.549), seguida pelo Sistema S (R$ 3.278) e pela privada (R$ 4.320)."
+
+"Para resumir em três pontos principais:
+
+Primeiro, nunca avaliar um programa educacional por uma taxa isolada: quem olha só reprovação não vê a evasão nos cursos técnicos longos, e quem olha só aprovação sobre desfechos superestima redes que quase não reprovam.
+
+Segundo, políticas públicas precisam ser seletivas pelo tipo de curso: cursos técnicos longos — sobretudo em tecnologia — pedem ações de permanência e acompanhamento de frequência; cursos FIC curtos pedem revisão de pré-requisitos e suporte pedagógico.
+
+E terceiro, a eficiência do Bolsa Formação dependia de escala: quando o programa perdeu volume, o custo unitário disparou.
+
+Fico à disposição para aprofundar qualquer uma das páginas ou mostrar os detalhes do tratamento em Python."
